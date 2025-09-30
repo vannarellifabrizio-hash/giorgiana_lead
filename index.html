@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grazie - Microblading</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #f7d6db; /* Rosa chiaro */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #222;
+      padding: 20px;
+    }
+    img.logo {
+      max-width: 250px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 25px;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 50px;
+      transition: background 0.3s;
+    }
+    .whatsapp-btn:hover {
+      background: #1EBE5D;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo da inserire manualmente -->
+  <img src="logo.png" alt="Logo" class="logo">
+
+  <!-- Messaggio -->
+  <h1>GRAZIE, TI CONTATTERÒ IL PRIMA POSSIBILE<br>NEGLI ORARI CHE MI HAI INDICATO.</h1>
+
+  <!-- Domanda -->
+  <p>Vuoi contattarmi subito su WhatsApp?</p>
+
+  <!-- Pulsante WhatsApp -->
+  <a href="https://wa.me/393481180868" class="whatsapp-btn">CHATTA CON ME</a>
+
+  <!-- Facebook Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '495818734690282'); 
+    fbq('track', 'PageView');
+    fbq('track', 'Lead');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=495818734690282&ev=PageView&noscript=1"/>
+  </noscript>
+
+</body>
+</html>
